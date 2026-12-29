@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Adaptive continuous voice crafting and audio mastering engine powered by Gemini AI and Gemini 3.8 TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
